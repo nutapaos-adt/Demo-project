@@ -1,27 +1,27 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+ไฟล์นี้ให้คำแนะนำแก่ Claude Code (claude.ai/code) เมื่อทำงานกับโค้ดในโปรเจกต์นี้
 
-## Repository state
+## สถานะของโปรเจกต์
 
-This repository currently contains **no application code** — only a documentation vault (Obsidian) for planning a project called "my-coffee-store". There is no package.json, build system, linter, or test suite yet. Do not assume a tech stack; none has been chosen or documented so far. When the user asks to scaffold the actual application, check the docs under `docs/02-design/02-technical/` first for any technical decisions that may have been recorded since this file was written.
+ปัจจุบันโปรเจกต์นี้**ยังไม่มีโค้ดแอปพลิเคชัน** — มีเพียง documentation vault (Obsidian) สำหรับวางแผนโปรเจกต์ชื่อ "my-coffee-store" เท่านั้น ยังไม่มี package.json, build system, linter หรือ test suite ห้ามสมมติเทคสแตกเอาเอง เพราะยังไม่มีการเลือกหรือบันทึกไว้ เมื่อผู้ใช้ขอให้เริ่ม scaffold แอปพลิเคชันจริง ให้ตรวจสอบเอกสารใน `docs/02-design/02-technical/` ก่อน เผื่อมีการตัดสินใจเชิงเทคนิคที่บันทึกเพิ่มเติมหลังจากไฟล์นี้ถูกเขียน
 
-## Documentation structure
+## โครงสร้างเอกสาร
 
-The `docs/` folder is an Obsidian vault (see `.obsidian/`) organized as a numbered pipeline that mirrors the project lifecycle. All content is written in Thai. Each folder has an `index.md` explaining its purpose and linking (via `[[wikilink]]` syntax) to upstream/downstream folders:
+โฟลเดอร์ `docs/` เป็น Obsidian vault (ดู `.obsidian/`) จัดเรียงเป็นลำดับขั้นตอนที่สะท้อนวงจรชีวิตของโปรเจกต์ เนื้อหาทั้งหมดเขียนเป็นภาษาไทย แต่ละโฟลเดอร์มีไฟล์ `index.md` อธิบายจุดประสงค์และลิงก์ (ผ่าน syntax `[[wikilink]]`) ไปยังโฟลเดอร์ต้นน้ำ/ปลายน้ำ:
 
-- `docs/01-requirements/` — requirements, flowing from spec → plan → task
-  - `01-spec/` — source-of-truth feature requirements, user stories, business rules, scope
-  - `02-plan/` — roadmap, phases/milestones, priorities derived from spec
-  - `03-task/` — concrete task breakdown derived from the plan
-- `docs/02-design/` — design, derived from requirements
-  - `01-prototypes/` — UI/UX wireframes, mockups, user flows
-  - `02-technical/` — architecture, database schema, API design, technology choices
-- `docs/03-testing/` — testing, derived from design
-  - `01-test-plan/` — test cases/scenarios written before testing
-  - `02-test-result/` — actual pass/fail results and bugs found
-- `docs/04-retrospectives/` — lessons learned per phase/sprint, informed by test results and the log
-- `docs/05-log/` — chronological changelog and decision log
-- `docs/00-archived/` — superseded documents; **never delete docs from the vault, move them here instead** to preserve decision history
+- `docs/01-requirements/` — ความต้องการ ไหลจาก spec → plan → task
+  - `01-spec/` — ข้อกำหนด/สเปคของระบบที่เป็น source of truth, user stories, business rules, ขอบเขตงาน
+  - `02-plan/` — roadmap, phase/milestone, ลำดับความสำคัญ ที่แตกมาจาก spec
+  - `03-task/` — งานย่อยที่ลงมือทำได้จริง แตกมาจากแผนงาน
+- `docs/02-design/` — การออกแบบ ต่อยอดมาจากความต้องการ
+  - `01-prototypes/` — UI/UX wireframe, mockup, user flow
+  - `02-technical/` — architecture, database schema, API design, การเลือกเทคโนโลยี
+- `docs/03-testing/` — การทดสอบ ต่อยอดมาจากการออกแบบ
+  - `01-test-plan/` — test case/scenario ที่เตรียมไว้ก่อนทดสอบจริง
+  - `02-test-result/` — ผล pass/fail จริง และบั๊กที่พบ
+- `docs/04-retrospectives/` — บทเรียนที่ได้ในแต่ละ phase/sprint โดยอ้างอิงจากผลทดสอบและ log
+- `docs/05-log/` — changelog และ decision log แบบเรียงตามลำดับเวลา
+- `docs/00-archived/` — เอกสารที่เลิกใช้งานแล้ว; **ห้ามลบเอกสารออกจาก vault โดยตรง ให้ย้ายมาไว้ที่นี่แทน** เพื่อรักษาประวัติการตัดสินใจ
 
-When adding or editing documentation, follow the existing flow direction (spec → plan → task → design → testing → retrospectives) and update the relevant `index.md` links rather than creating disconnected files. Keep new docs in Thai to match the existing vault.
+เมื่อจะเพิ่มหรือแก้ไขเอกสาร ให้ทำตามทิศทางการไหลของงานเดิม (spec → plan → task → design → testing → retrospectives) และอัปเดตลิงก์ใน `index.md` ที่เกี่ยวข้อง แทนที่จะสร้างไฟล์ที่ไม่เชื่อมโยงกับใคร เอกสารใหม่ให้เขียนเป็นภาษาไทยให้สอดคล้องกับ vault เดิม
