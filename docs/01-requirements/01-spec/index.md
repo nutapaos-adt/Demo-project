@@ -12,3 +12,4 @@
 ## รายการเอกสาร
 
 - [[20260804-001-table-self-order|20260804-001-table-self-order]] — ระบบสั่งกาแฟด้วยตนเองจากโต๊ะ (Table Self-Order)
+- [[20260804-002-log-storage-and-pdpa-compliance|20260804-002-log-storage-and-pdpa-compliance]] — การเก็บ Log และการปฏิบัติตาม PDPA สำหรับระบบ Table Self-Order

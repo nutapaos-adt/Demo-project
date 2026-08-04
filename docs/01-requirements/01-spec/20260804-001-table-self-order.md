@@ -43,3 +43,4 @@
 
 ## เอกสารที่เกี่ยวข้อง
 - [[../index|01-requirements]]
+- [[20260804-002-log-storage-and-pdpa-compliance|การเก็บ Log และการปฏิบัติตาม PDPA สำหรับระบบ Table Self-Order]] — เอกสารต่อยอดที่กำหนดรายละเอียดเรื่อง log storage และ PDPA compliance ของระบบนี้ (เพิ่มเมื่อ 2026-08-04)
